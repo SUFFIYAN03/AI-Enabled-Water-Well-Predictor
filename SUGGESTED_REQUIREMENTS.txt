@@ -1,0 +1,7 @@
+# Suggested minimal requirements — adapt to your project's actual imports
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter

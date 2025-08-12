@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+.env
+.ipynb_checkpoints
+.DS_Store
+
+# Data
+data/
+*.csv
+*.db
+*.sqlite
+
+# IDEs
+.vscode/
+.idea/
+
+# Mac
+*.DS_Store
+
+# Node
+node_modules/
+
+# archives
+*.zip
